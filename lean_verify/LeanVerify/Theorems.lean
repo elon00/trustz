@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms trustz_reentrancy_blocked
+#print axioms trustz_underpaid_rejected
+#print axioms trustz_zero_owner_rejected
+#print axioms trustz_mint_preserves_cap
+#print axioms trustz_mint_conserves_supply_diff
+end LeanVerify
